@@ -1,0 +1,224 @@
+{
+  "model": "network",
+  "split": "validation",
+  "selected_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "hidden_units": 16,
+    "alpha": 0.01
+  },
+  "candidates": [
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "hidden_units": 16,
+        "alpha": 0.0001
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.7416666666666667
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "hidden_units": 16,
+        "alpha": 0.01
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.7416666666666667
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "hidden_units": 16,
+        "alpha": 1.0
+      },
+      "validation_accuracy": 0.7777777777777778,
+      "validation_macro_f1": 0.7507229612492771
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "hidden_units": 64,
+        "alpha": 0.0001
+      },
+      "validation_accuracy": 0.7777777777777778,
+      "validation_macro_f1": 0.7646198830409356
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "hidden_units": 64,
+        "alpha": 0.01
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.7416666666666667
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "hidden_units": 64,
+        "alpha": 1.0
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.7241147741147741
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "hidden_units": 16,
+        "alpha": 0.0001
+      },
+      "validation_accuracy": 0.7777777777777778,
+      "validation_macro_f1": 0.7532292269134374
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "hidden_units": 16,
+        "alpha": 0.01
+      },
+      "validation_accuracy": 0.8055555555555556,
+      "validation_macro_f1": 0.7789943974154501
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "hidden_units": 16,
+        "alpha": 1.0
+      },
+      "validation_accuracy": 0.7222222222222222,
+      "validation_macro_f1": 0.6874493927125505
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "hidden_units": 64,
+        "alpha": 0.0001
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.7293650793650793
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "hidden_units": 64,
+        "alpha": 0.01
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.7293650793650793
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "hidden_units": 64,
+        "alpha": 1.0
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.7093358395989975
+    }
+  ],
+  "metrics": {
+    "examples": 36,
+    "accuracy": 0.8055555555555556,
+    "macro_f1": 0.7789943974154501,
+    "per_label": {
+      "reminder": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9473684210526315,
+        "support": 9
+      },
+      "learning_help": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8888888888888888,
+        "f1": 0.8888888888888888,
+        "support": 9
+      },
+      "planning": {
+        "precision": 0.6923076923076923,
+        "recall": 1.0,
+        "f1": 0.8181818181818182,
+        "support": 9
+      },
+      "motivation": {
+        "precision": 0.75,
+        "recall": 0.3333333333333333,
+        "f1": 0.46153846153846156,
+        "support": 9
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "reminder",
+        "learning_help",
+        "planning",
+        "motivation"
+      ],
+      "note": "rows are true labels, columns are predicted labels",
+      "matrix": [
+        [
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          3
+        ]
+      ]
+    }
+  }
+}

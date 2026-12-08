@@ -6,7 +6,7 @@ Nexter reads a short message and predicts whether the user wants a reminder, lea
 
 The project focuses on building, training, explaining, and evaluating a small neural network.
 
-**Status:** In development. The dataset, the baseline model, and the desktop app work. The neural network and the final test-set evaluation are not built yet, so the app currently uses the baseline model.
+**Status:** In development. The dataset, the baseline model, the neural network, and the desktop app work. The app uses the neural network. The final test-set evaluation is not built yet.
 
 ## Project goals
 
@@ -47,7 +47,7 @@ Tested with Python 3.14.10 (64-bit) on Windows 11. Exact package versions are pi
 | Tool | Version | Use |
 |---|---|---|
 | Python | 3.14.10 | Application and training code |
-| scikit-learn | 1.9.1 | TF-IDF text features, logistic-regression baseline, evaluation (and later a small `MLPClassifier` neural network) |
+| scikit-learn | 1.9.1 | TF-IDF text features, logistic-regression baseline, `MLPClassifier` neural network, evaluation |
 | CustomTkinter | 6.0.0 | Desktop message input, prediction display, and correction controls |
 | joblib | 1.6.0 | Save and load the fitted preprocessing/model pipeline |
 | CSV / JSON | — | Labeled examples, corrections, model metadata, and evaluation results |
@@ -77,9 +77,9 @@ python -m pip install -r requirements.txt
 | Command | What it does |
 |---|---|
 | `python -m src.data` | Validates `data/intents.csv` and writes the train/validation/test splits to `data/splits/`. Only needed after editing the dataset. Use `--seed` to change the random seed (default 42). |
-| `python train.py` | Trains the baseline on the training split, selects its settings on the validation split, and saves the model, its metadata, and a validation report. |
-| `python app.py` | Opens the desktop app. Requires a trained model. |
-| `python -m unittest` | Runs the 34 tests. |
+| `python train.py` | Trains the baseline and the neural network on the training split, selects each one's settings on the validation split, and saves each model, its metadata, and a validation report. Use `--model baseline` or `--model network` to train only one. |
+| `python app.py` | Opens the desktop app. Uses the neural network if it has been trained, otherwise the baseline; the window title shows which. |
+| `python -m unittest` | Runs the 37 tests. |
 
 ### Using the app
 
@@ -98,7 +98,15 @@ If no model has been trained, the app says so and disables prediction.
 5. Save the fitted TF-IDF processor and classifier together as one pipeline, with metadata such as the label order and vocabulary size.
 6. In the app, apply the same saved pipeline to each new message.
 
-The **baseline** classifier is logistic regression. The planned **neural network** (`MLPClassifier`) will add a small hidden layer between the TF-IDF input and the four outputs, and will be compared with the baseline on the same splits.
+The **baseline** classifier is logistic regression: each TF-IDF feature has one weight per category.
+
+The **neural network** (`MLPClassifier`) adds one hidden layer between the TF-IDF input and the four outputs:
+
+1. Every TF-IDF feature connects to every hidden unit. A hidden unit adds up its weighted inputs and passes the result through ReLU (negative values become 0), so it can respond to combinations of words, not just single words.
+2. The hidden units connect to four outputs, and softmax turns the outputs into probabilities that add up to 1.
+3. Training uses the Adam optimizer to reduce cross-entropy loss: how much probability the network gave to the wrong categories. An L2 penalty (`alpha`) keeps weights small so the network does not just memorize the 168 training messages.
+
+Both models are trained on the same splits with the same seed.
 
 A confidence score is the model's estimated probability for a category. It does not guarantee correctness or prove that a message belongs to one of the supported categories.
 
@@ -109,7 +117,7 @@ Nexter/
     README.md
     requirements.txt            pinned, tested dependency versions
     app.py                      desktop app
-    train.py                    trains and selects the baseline
+    train.py                    trains and selects the baseline and the neural network
     src/
         data.py                 dataset loading, validation, and splitting
         inputs.py               message validation
@@ -121,17 +129,17 @@ Nexter/
         feedback/
             corrections.csv     created when the first correction is saved (not committed)
     models/
-        baseline_pipeline.joblib
-        baseline_metadata.json
+        baseline_pipeline.joblib, baseline_metadata.json
+        network_pipeline.joblib, network_metadata.json
     reports/
-        baseline_validation.json
+        baseline_validation.json, network_validation.json
     docs/
         labeling_rules.md
     tests/
         test_data.py, test_inputs.py, test_classifier.py, test_feedback.py
 ```
 
-Planned: `evaluate.py`, the neural-network pipeline and metadata, test-set reports and a comparison, `docs/architecture.md`, and screenshots.
+Planned: `evaluate.py`, test-set reports and a comparison, `docs/architecture.md`, and screenshots.
 
 ## Dataset
 
@@ -173,7 +181,9 @@ To compare a later improvement, keep the original model and evaluate both on the
 
 ### Results so far
 
-**Baseline (TF-IDF + logistic regression), validation split only.** The test set has not been used yet.
+Validation split only. The test set has not been used yet.
+
+**Baseline (TF-IDF + logistic regression).**
 
 Six settings were tried (single words or words plus word pairs, each with regularization C = 0.1, 1, 10). Single words with C = 10 scored best, with a vocabulary of 448 words.
 
@@ -196,7 +206,28 @@ Confusion matrix (rows are true labels, columns are predictions):
 
 Motivation is the weakest category: 6 of 9 were missed, most often predicted as planning. Motivation messages tend to describe a feeling (“I'm exhausted but I still have work to do”) instead of using a keyword the model has learned. With only 9 messages per category, one prediction changes a category's recall by about 0.11, so these figures are rough.
 
-Full details are in `reports/baseline_validation.json` and `models/baseline_metadata.json`.
+**Neural network (TF-IDF + one hidden layer).**
+
+Twelve settings were tried (single words or words plus word pairs; 16 or 64 hidden units; alpha = 0.0001, 0.01, 1). Words plus word pairs, 16 hidden units, and alpha = 0.01 scored best, with a vocabulary of 1,272 words and pairs.
+
+| Category | Precision | Recall | F1 |
+|---|---|---|---|
+| reminder | 0.90 | 1.00 | 0.95 |
+| learning_help | 0.89 | 0.89 | 0.89 |
+| planning | 0.69 | 1.00 | 0.82 |
+| motivation | 0.75 | 0.33 | 0.46 |
+| **Overall** | accuracy **0.81** | | macro F1 **0.779** |
+
+| | reminder | learning_help | planning | motivation |
+|---|---|---|---|---|
+| **reminder** | 9 | 0 | 0 | 0 |
+| **learning_help** | 0 | 8 | 0 | 1 |
+| **planning** | 0 | 0 | 9 | 0 |
+| **motivation** | 1 | 1 | 4 | 3 |
+
+The network gets two more validation messages right than the baseline (29 of 36 against 27), both in planning. Motivation is no better: it still misses 6 of 9, and 4 of those are now predicted as planning. Two messages is a small difference on 36 examples, and the network's setting was chosen on these same messages, so the held-out test set is needed before calling it better.
+
+Full details are in `reports/` and `models/` (`*_validation.json`, `*_metadata.json`).
 
 ## Development milestones
 

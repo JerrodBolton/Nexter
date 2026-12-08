@@ -90,6 +90,33 @@ class BaselineTests(unittest.TestCase):
         with self.assertRaises(MessageError):
             self.classifier.predict(pipeline, "   ")
 
+    def test_network_predicts_known_labels_with_probabilities(self):
+        pipeline = self.classifier.build_network(hidden_units=8).fit(self.texts, self.labels)
+        self.assertEqual(sorted(pipeline.classes_), sorted(LABELS))
+        prediction = self.classifier.predict(pipeline, "Remind me to call my mom")
+        self.assertIn(prediction.label, LABELS)
+        self.assertAlmostEqual(sum(prediction.scores.values()), 1.0, places=6)
+        self.assertEqual(pipeline.named_steps["classifier"].hidden_layer_sizes, (8,))
+
+    def test_network_is_reproducible_with_same_seed(self):
+        message = ["Help me plan my revision"]
+        first = self.classifier.build_network(seed=7).fit(self.texts, self.labels)
+        second = self.classifier.build_network(seed=7).fit(self.texts, self.labels)
+        self.assertEqual(first.predict_proba(message).tolist(),
+                         second.predict_proba(message).tolist())
+
+    def test_select_network_tries_every_setting(self):
+        grid = [
+            {"ngram_range": (1, 1), "hidden_units": 8, "alpha": 0.01},
+            {"ngram_range": (1, 2), "hidden_units": 8, "alpha": 0.01},
+        ]
+        pipeline, params, candidates = self.classifier.select_network(
+            self.texts, self.labels, self.texts, self.labels, grid=grid
+        )
+        self.assertEqual(len(candidates), len(grid))
+        self.assertIn(params, [c["params"] for c in candidates])
+        self.assertIsNotNone(pipeline.predict(["Plan my day"]))
+
     def test_missing_model_gives_clear_error(self):
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaisesRegex(self.classifier.ModelError, "python train.py"):
