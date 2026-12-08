@@ -11,12 +11,28 @@ from pathlib import Path
 
 import customtkinter as ctk
 
-from src.classifier import BASELINE_MODEL_PATH, ModelError, Prediction, load_model, predict
+from src.classifier import (
+    BASELINE_MODEL_PATH,
+    NETWORK_MODEL_PATH,
+    ModelError,
+    Prediction,
+    load_model,
+    predict,
+)
 from src.data import LABELS
 from src.feedback import FEEDBACK_PATH, save_correction
 from src.inputs import MessageError
 
-MODEL_PATH = BASELINE_MODEL_PATH
+MODEL_DESCRIPTIONS = {
+    "network_pipeline": "neural network",
+    "baseline_pipeline": "baseline",
+}
+
+
+def default_model_path() -> Path:
+    """The neural network if it has been trained, otherwise the baseline."""
+    return NETWORK_MODEL_PATH if NETWORK_MODEL_PATH.is_file() else BASELINE_MODEL_PATH
+
 
 LABEL_NAMES = {
     "reminder": "Reminder",
@@ -31,14 +47,16 @@ MUTED_COLOR = ("gray35", "gray70")
 
 
 class NexterApp(ctk.CTk):
-    def __init__(self, model_path: Path = MODEL_PATH, feedback_path: Path = FEEDBACK_PATH):
+    def __init__(self, model_path: Path | None = None, feedback_path: Path = FEEDBACK_PATH):
         super().__init__()
-        self.title("Nexter")
+        model_path = Path(model_path) if model_path is not None else default_model_path()
+        self.model_name = model_path.stem
+        description = MODEL_DESCRIPTIONS.get(self.model_name, self.model_name)
+        self.title(f"Nexter ({description})")
         self.geometry("560x600")
         self.minsize(480, 560)
 
         self.feedback_path = feedback_path
-        self.model_name = Path(model_path).stem
         self.prediction: Prediction | None = None
 
         self.pipeline = None

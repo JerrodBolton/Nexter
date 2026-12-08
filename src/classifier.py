@@ -11,7 +11,7 @@ import platform
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 import joblib
 import sklearn
@@ -23,6 +23,7 @@ from sklearn.metrics import (
     f1_score,
     precision_recall_fscore_support,
 )
+from sklearn.neural_network import MLPClassifier
 from sklearn.pipeline import Pipeline
 
 from src.data import DEFAULT_SEED, LABELS, PROJECT_ROOT
@@ -32,12 +33,23 @@ MODELS_DIR = PROJECT_ROOT / "models"
 REPORTS_DIR = PROJECT_ROOT / "reports"
 BASELINE_MODEL_PATH = MODELS_DIR / "baseline_pipeline.joblib"
 BASELINE_METADATA_PATH = MODELS_DIR / "baseline_metadata.json"
+NETWORK_MODEL_PATH = MODELS_DIR / "network_pipeline.joblib"
+NETWORK_METADATA_PATH = MODELS_DIR / "network_metadata.json"
 
 # Settings tried during baseline selection. Each is scored on validation data.
 BASELINE_GRID: list[dict[str, Any]] = [
     {"ngram_range": ngram_range, "C": c}
     for ngram_range in [(1, 1), (1, 2)]
     for c in [0.1, 1.0, 10.0]
+]
+
+# Settings tried during neural-network selection: the size of the single hidden
+# layer and the L2 penalty (alpha) that keeps its weights small.
+NETWORK_GRID: list[dict[str, Any]] = [
+    {"ngram_range": ngram_range, "hidden_units": hidden_units, "alpha": alpha}
+    for ngram_range in [(1, 1), (1, 2)]
+    for hidden_units in [16, 64]
+    for alpha in [0.0001, 0.01, 1.0]
 ]
 
 
@@ -83,6 +95,36 @@ def build_baseline(
     )
 
 
+def build_network(
+    ngram_range: tuple[int, int] = (1, 2),
+    hidden_units: int = 64,
+    alpha: float = 0.0001,
+    seed: int = DEFAULT_SEED,
+) -> Pipeline:
+    """TF-IDF features followed by a neural network with one hidden layer.
+
+    Each TF-IDF feature feeds every hidden unit; the hidden units (ReLU) feed
+    four softmax outputs, one per label. Training uses the Adam optimizer to
+    reduce cross-entropy loss on the training split.
+    """
+    return Pipeline(
+        [
+            ("tfidf", TfidfVectorizer(lowercase=True, ngram_range=ngram_range, sublinear_tf=True)),
+            (
+                "classifier",
+                MLPClassifier(
+                    hidden_layer_sizes=(hidden_units,),
+                    activation="relu",
+                    solver="adam",
+                    alpha=alpha,
+                    max_iter=2000,
+                    random_state=seed,
+                ),
+            ),
+        ]
+    )
+
+
 def evaluate(pipeline: Pipeline, texts: list[str], labels: list[str]) -> dict[str, Any]:
     """Accuracy, macro F1, per-label scores, and a confusion matrix."""
     predicted = pipeline.predict(texts)
@@ -122,7 +164,34 @@ def select_baseline(
     seed: int = DEFAULT_SEED,
     grid: list[dict[str, Any]] = BASELINE_GRID,
 ) -> tuple[Pipeline, dict[str, Any], list[dict[str, Any]]]:
-    """Fit one baseline per setting and keep the best on validation macro F1.
+    """Fit one baseline per setting and keep the best on validation macro F1."""
+    return select_model(build_baseline, train_texts, train_labels, val_texts, val_labels,
+                        seed=seed, grid=grid)
+
+
+def select_network(
+    train_texts: list[str],
+    train_labels: list[str],
+    val_texts: list[str],
+    val_labels: list[str],
+    seed: int = DEFAULT_SEED,
+    grid: list[dict[str, Any]] = NETWORK_GRID,
+) -> tuple[Pipeline, dict[str, Any], list[dict[str, Any]]]:
+    """Fit one network per setting and keep the best on validation macro F1."""
+    return select_model(build_network, train_texts, train_labels, val_texts, val_labels,
+                        seed=seed, grid=grid)
+
+
+def select_model(
+    build: Callable[..., Pipeline],
+    train_texts: list[str],
+    train_labels: list[str],
+    val_texts: list[str],
+    val_labels: list[str],
+    seed: int,
+    grid: list[dict[str, Any]],
+) -> tuple[Pipeline, dict[str, Any], list[dict[str, Any]]]:
+    """Fit one pipeline per setting and keep the best on validation macro F1.
 
     Ties keep the earlier (simpler) setting. The chosen pipeline is trained on
     the training split only, so validation scores stay a fair estimate.
@@ -131,7 +200,7 @@ def select_baseline(
     best_score = -1.0
     candidates = []
     for params in grid:
-        pipeline = build_baseline(seed=seed, **params).fit(train_texts, train_labels)
+        pipeline = build(seed=seed, **params).fit(train_texts, train_labels)
         metrics = evaluate(pipeline, val_texts, val_labels)
         candidates.append(
             {
