@@ -241,7 +241,9 @@ Nexter is intended to support these AI objective areas. Confirm the official wor
 | AI 3 — Machine-learning systems | Dataset, split method, preprocessing, training code, saved pipeline, and evaluation results |
 | AI 5 — Neural networks | Network diagram and explanation of inputs, hidden layers, outputs, weight updates, errors, and limitations |
 
-Course, professor, repository URL, screenshots, and demonstration link should be added once confirmed. Objective completion is not claimed by this plan.
+**Repository:** https://github.com/JerrodBolton/Nexter
+
+Course, professor, screenshots, and demonstration link should be added once confirmed. Objective completion is not claimed by this plan.
 
 ## License
 
