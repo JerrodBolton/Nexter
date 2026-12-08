@@ -1,0 +1,4 @@
+# Tested with Python 3.14.10 (64-bit) on Windows 11.
+scikit-learn==1.9.1
+joblib==1.6.0
+customtkinter==6.0.0

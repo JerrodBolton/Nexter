@@ -1,0 +1,241 @@
+text,label
+Remind me to study Java tonight,reminder
+Remind me to review my notes,reminder
+Don't let me forget my dentist appointment tomorrow,reminder
+Can you remind me to submit the lab report by Friday,reminder
+Ping me at 6 to start my homework,reminder
+Remember that my calculus quiz is on Monday,reminder
+I need a reminder to call my advisor,reminder
+Set a reminder for the group meeting at 3pm,reminder
+Make sure I don't forget to email my professor,reminder
+Remind me to drink water every hour,reminder
+Tell me to take a break in 30 minutes,reminder
+Nudge me to practice piano after dinner,reminder
+Remind me about the library book due date,reminder
+"I keep forgetting to back up my code, so remind me",reminder
+Alert me when it's time to leave for class,reminder
+Remind me to pay the phone bill on the 15th,reminder
+Please remember to tell me to water the plants,reminder
+Give me a heads up before the registration deadline,reminder
+Remind me tomorrow morning to print my essay,reminder
+Don't let me miss the scholarship application deadline,reminder
+Can you jog my memory about the project meeting later,reminder
+Set an alarm to remind me to stretch,reminder
+Remind me to bring my calculator to the exam,reminder
+I need to remember to renew my bus pass,reminder
+Remind me in two hours to check the oven,reminder
+Make a note to remind me about my mom's birthday,reminder
+Remind me to push my code to GitHub before bed,reminder
+Could you remind me to reply to my lab partner's message,reminder
+Remind me next week to book a haircut,reminder
+Help me remember to take my vitamins,reminder
+Remind me to start the reading for history class,reminder
+I want a reminder to submit my timesheet,reminder
+Remind me to cancel the free trial before it renews,reminder
+Ping me tonight about the flashcards,reminder
+Remind me at noon to eat lunch,reminder
+Please remind me to charge my laptop,reminder
+Remind me Thursday to pick up the package,reminder
+Don't let me forget to bring my ID card,reminder
+Reminder to email the TA about my grade,reminder
+Remind me to review chapter five before the quiz,reminder
+Can you remind me to stand up and walk around,reminder
+Set a reminder to return the borrowed charger,reminder
+Remind me to log my study hours each evening,reminder
+Remind me about the career fair on Wednesday,reminder
+Remind me to text my study group tomorrow,reminder
+I need you to remind me to update my resume,reminder
+Remind me to check my exam results on Friday,reminder
+Remind me in ten minutes to get back to work,reminder
+Remind me to finish the quiz on the course website,reminder
+Remind me to take out the trash tonight,reminder
+Tell me later to call the bank,reminder
+Remind me to sign up for the hackathon,reminder
+Remind me before 9 to join the online lecture,reminder
+Remind me to fill out the course evaluation,reminder
+Make sure to remind me to read my emails,reminder
+Remind me to buy groceries after class,reminder
+Set a reminder for my doctor appointment next Tuesday,reminder
+Remind me to send the attendance form,reminder
+Remind me to download the lecture slides,reminder
+Don't let me forget that rent is due on the first,reminder
+Explain binary search in simple words,learning_help
+Explain how a Python loop works,learning_help
+What is the difference between a list and a tuple,learning_help
+How does recursion work,learning_help
+Can you help me understand photosynthesis,learning_help
+I don't get how derivatives work,learning_help
+What does big O notation mean,learning_help
+Teach me how to solve quadratic equations,learning_help
+Why does my for loop run one extra time,learning_help
+What is an object in object-oriented programming,learning_help
+Explain the difference between TCP and UDP,learning_help
+How do neural networks learn,learning_help
+Break down the causes of World War I for me,learning_help
+What's a pointer in C,learning_help
+I'm confused about how inheritance works in Java,learning_help
+Help me understand what a variable is,learning_help
+Can you explain supply and demand,learning_help
+How do I calculate the area of a circle,learning_help
+What is the meaning of the word ubiquitous,learning_help
+Explain what an API is like I'm five,learning_help
+How does a hash table store data,learning_help
+What is the Pythagorean theorem,learning_help
+Can you walk me through long division,learning_help
+I don't understand the difference between mitosis and meiosis,learning_help
+What does a compiler actually do,learning_help
+Explain what SQL joins are,learning_help
+How does gradient descent work,learning_help
+Why is the sky blue,learning_help
+What's the difference between weather and climate,learning_help
+Help me understand how to use git branches,learning_help
+Can you clarify what a function parameter is,learning_help
+What is TF-IDF,learning_help
+Explain how interest rates affect inflation,learning_help
+How do I read a confusion matrix,learning_help
+What does it mean when code is asynchronous,learning_help
+Give me a simple explanation of electricity,learning_help
+What is the difference between == and is in Python,learning_help
+Teach me the basics of Spanish verb conjugation,learning_help
+I'm stuck on understanding linked lists,learning_help
+Explain the water cycle,learning_help
+How do vaccines train the immune system,learning_help
+What is a stack versus a queue,learning_help
+Can you explain what overfitting means,learning_help
+How does merge sort work,learning_help
+Show me how to convert Celsius to Fahrenheit,learning_help
+What's the purpose of a constructor,learning_help
+I need help understanding probability,learning_help
+Describe how the heart pumps blood,learning_help
+What is a prime number,learning_help
+Explain what a dictionary is in Python,learning_help
+How do I find the slope of a line,learning_help
+What does the HTTP status code 404 mean,learning_help
+Help me understand Newton's second law,learning_help
+Why do we use virtual environments in Python,learning_help
+Can you explain matrix multiplication step by step,learning_help
+What is the difference between RAM and storage,learning_help
+Explain the plot of Macbeth briefly,learning_help
+How does encryption keep data safe,learning_help
+What does a try except block do,learning_help
+Explain what a loop invariant is,learning_help
+Help me organize my study schedule,planning
+Help me organize tomorrow,planning
+Plan my week around three exams,planning
+Can you help me make a study timetable,planning
+How should I split my time between math and chemistry,planning
+I have five assignments due so help me prioritize them,planning
+Make a schedule for my Saturday,planning
+Help me break this project into smaller steps,planning
+Create a plan to finish my thesis by May,planning
+What order should I do my homework in tonight,planning
+Help me map out a revision plan for finals,planning
+I need to balance work and classes this semester,planning
+Build me a daily routine that includes exercise,planning
+Organize my to-do list by priority,planning
+Help me plan the next two weeks of coding practice,planning
+How can I fit studying around my part-time job,planning
+Draft a timeline for our group project,planning
+Help me set goals for this semester,planning
+Lay out a weekly plan for learning Python,planning
+I need a plan for preparing for the SAT in two months,planning
+Help me decide what to work on first today,planning
+Sort these tasks into today and tomorrow,planning
+Create a morning routine for school days,planning
+Help me schedule study blocks between my classes,planning
+Can you plan out my reading for the next month,planning
+Make a checklist for moving into my dorm,planning
+Help me structure my day so I'm more productive,planning
+Plan a study session for tonight with breaks,planning
+How should I organize my notes for the semester,planning
+Help me set milestones for my portfolio project,planning
+I want to plan my summer internship applications,planning
+Give me a step by step plan to learn web development,planning
+Help me arrange my errands for the afternoon,planning
+Make a timetable that covers all four subjects,planning
+"I have too much to do this week, help me organize it",planning
+Help me plan how to finish this essay over three days,planning
+Organize my weekend so I can study and rest,planning
+Can you help me plan my budget for the month,planning
+Set up a revision calendar before the exam,planning
+Help me allocate time for each chapter,planning
+Create an hour-by-hour plan for my exam day,planning
+Plan how I can catch up on missed lectures,planning
+Help me prioritize between the club meeting and homework,planning
+Make a weekly meal and study plan,planning
+Help me organize my project tasks on a board,planning
+What's a good way to schedule practice problems each day,planning
+Plan my evening so I finish everything by 10,planning
+Help me outline the steps for my science fair project,planning
+I need a strategy for spreading out my reading assignments,planning
+Help me plan a realistic workload for this week,planning
+Build a study plan for the AWS certification,planning
+Help me figure out a schedule for the gym and classes,planning
+Create a plan to clean up my coding projects folder,planning
+Help me split this big assignment into daily goals,planning
+Organize my upcoming deadlines into a calendar,planning
+Plan the agenda for my study group meeting,planning
+Help me rearrange my schedule after missing a day,planning
+Map out my goals for the next three months,planning
+How do I plan a semester with six classes,planning
+Help me organize the order of topics to review,planning
+I need some encouragement to keep studying,motivation
+I need encouragement to finish this assignment,motivation
+I feel like giving up on learning to code,motivation
+Can you motivate me to start my homework,motivation
+I'm so tired of studying and want to quit,motivation
+Tell me something to keep me going,motivation
+I failed my test and feel terrible,motivation
+Give me a pep talk before my exam,motivation
+I don't think I'm smart enough for this class,motivation
+I've been procrastinating all day and feel bad,motivation
+Help me stay motivated this week,motivation
+I'm burned out and can't focus anymore,motivation
+Say something encouraging please,motivation
+Everyone else seems to understand this except me,motivation
+I'm nervous about my presentation tomorrow,motivation
+I need a confidence boost,motivation
+Why should I keep going when nothing works,motivation
+I keep making mistakes and it's frustrating,motivation
+Cheer me up because I had a rough day at school,motivation
+I'm overwhelmed and don't know if I can do this,motivation
+Remind me why I started learning to code,motivation
+I feel stuck and unmotivated,motivation
+Give me a reason to get out of bed and study,motivation
+I'm losing hope about getting into college,motivation
+Help me believe in myself,motivation
+I studied so hard and still got a bad grade,motivation
+I'm scared I'll fail the final,motivation
+Motivate me to finish this last chapter,motivation
+I need some inspiration to keep working on my project,motivation
+My code never works and I feel useless,motivation
+Encourage me to go to the gym after class,motivation
+I'm doubting whether I chose the right major,motivation
+I feel behind compared to my classmates,motivation
+Pump me up for the coding interview,motivation
+I'm exhausted but I still have work to do,motivation
+Tell me I can do this,motivation
+I've lost my drive to practice,motivation
+It's hard to stay positive after so many rejections,motivation
+I need a push to start writing my essay,motivation
+Help me get back on track after a bad week,motivation
+Give me an inspiring quote about perseverance,motivation
+I feel like quitting the programming course,motivation
+Lift my spirits before the big test,motivation
+I'm anxious about starting my new job,motivation
+Say something to keep me from giving up,motivation
+I've been studying for hours and feel drained,motivation
+Help me find the energy to finish today,motivation
+I don't feel like doing anything today,motivation
+I got rejected from the internship and feel down,motivation
+Help me stop feeling discouraged about math,motivation
+I need motivation to wake up early and study,motivation
+Encourage me to keep practicing guitar,motivation
+Nothing is clicking and I want to give up,motivation
+Convince me to keep studying for one more hour,motivation
+I feel like a failure today,motivation
+I need someone to tell me it will be okay,motivation
+Keep me motivated during finals week,motivation
+Help me stay positive about learning Java,motivation
+I can't make myself start this assignment,motivation
+Give me a little motivation to finish the semester strong,motivation

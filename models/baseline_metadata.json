@@ -1,0 +1,24 @@
+{
+  "model_type": "tfidf_logistic_regression",
+  "params": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "C": 10.0
+  },
+  "label_order": [
+    "learning_help",
+    "motivation",
+    "planning",
+    "reminder"
+  ],
+  "vocabulary_size": 448,
+  "seed": 42,
+  "train_examples": 168,
+  "dataset_sha256": "c128a3e07ddbce4e224f48af98673e0a2735c984c2a09cb254a44c5100bc5636",
+  "trained_at": "2026-12-08T00:10:08+00:00",
+  "python_version": "3.14.10",
+  "scikit_learn_version": "1.9.1",
+  "joblib_version": "1.6.0"
+}

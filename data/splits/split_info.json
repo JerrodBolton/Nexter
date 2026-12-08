@@ -1,0 +1,46 @@
+{
+  "source": "intents.csv",
+  "source_sha256": "c128a3e07ddbce4e224f48af98673e0a2735c984c2a09cb254a44c5100bc5636",
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "labels": [
+    "reminder",
+    "learning_help",
+    "planning",
+    "motivation"
+  ],
+  "duplicates_removed": 0,
+  "counts": {
+    "train": {
+      "total": 168,
+      "by_label": {
+        "reminder": 42,
+        "learning_help": 42,
+        "planning": 42,
+        "motivation": 42
+      }
+    },
+    "validation": {
+      "total": 36,
+      "by_label": {
+        "reminder": 9,
+        "learning_help": 9,
+        "planning": 9,
+        "motivation": 9
+      }
+    },
+    "test": {
+      "total": 36,
+      "by_label": {
+        "reminder": 9,
+        "learning_help": 9,
+        "planning": 9,
+        "motivation": 9
+      }
+    }
+  }
+}

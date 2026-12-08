@@ -1,0 +1,145 @@
+{
+  "model": "baseline",
+  "split": "validation",
+  "selected_params": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "C": 10.0
+  },
+  "candidates": [
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "C": 0.1
+      },
+      "validation_accuracy": 0.6666666666666666,
+      "validation_macro_f1": 0.6348178137651821
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "C": 1.0
+      },
+      "validation_accuracy": 0.6944444444444444,
+      "validation_macro_f1": 0.6611336032388664
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "C": 10.0
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.724595141700405
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "C": 0.1
+      },
+      "validation_accuracy": 0.6944444444444444,
+      "validation_macro_f1": 0.656704260651629
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "C": 1.0
+      },
+      "validation_accuracy": 0.7222222222222222,
+      "validation_macro_f1": 0.6833333333333335
+    },
+    {
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "C": 10.0
+      },
+      "validation_accuracy": 0.75,
+      "validation_macro_f1": 0.7093358395989975
+    }
+  ],
+  "metrics": {
+    "examples": 36,
+    "accuracy": 0.75,
+    "macro_f1": 0.724595141700405,
+    "per_label": {
+      "reminder": {
+        "precision": 0.8181818181818182,
+        "recall": 1.0,
+        "f1": 0.9,
+        "support": 9
+      },
+      "learning_help": {
+        "precision": 0.7272727272727273,
+        "recall": 0.8888888888888888,
+        "f1": 0.8,
+        "support": 9
+      },
+      "planning": {
+        "precision": 0.7,
+        "recall": 0.7777777777777778,
+        "f1": 0.7368421052631579,
+        "support": 9
+      },
+      "motivation": {
+        "precision": 0.75,
+        "recall": 0.3333333333333333,
+        "f1": 0.46153846153846156,
+        "support": 9
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "reminder",
+        "learning_help",
+        "planning",
+        "motivation"
+      ],
+      "note": "rows are true labels, columns are predicted labels",
+      "matrix": [
+        [
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          7,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          3
+        ]
+      ]
+    }
+  }
+}

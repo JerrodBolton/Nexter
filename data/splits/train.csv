@@ -1,0 +1,169 @@
+text,label,group
+Plan a study session for tonight with breaks,planning,plan a study session for tonight with breaks
+Remind me in two hours to check the oven,reminder,remind me in two hours to check the oven
+Explain what a loop invariant is,learning_help,explain what a loop invariant is
+Help me get back on track after a bad week,motivation,help me get back on track after a bad week
+I'm overwhelmed and don't know if I can do this,motivation,i m overwhelmed and don t know if i can do this
+Set a reminder for my doctor appointment next Tuesday,reminder,set a reminder for my doctor appointment next tuesday
+What is the difference between a list and a tuple,learning_help,what is the difference between a list and a tuple
+Remind me to check my exam results on Friday,reminder,remind me to check my exam results on friday
+Motivate me to finish this last chapter,motivation,motivate me to finish this last chapter
+How does recursion work,learning_help,how does recursion work
+Please remind me to charge my laptop,reminder,please remind me to charge my laptop
+Break down the causes of World War I for me,learning_help,break down the causes of world war i for me
+I studied so hard and still got a bad grade,motivation,i studied so hard and still got a bad grade
+Teach me the basics of Spanish verb conjugation,learning_help,teach me the basics of spanish verb conjugation
+Help me understand how to use git branches,learning_help,help me understand how to use git branches
+Can you explain supply and demand,learning_help,can you explain supply and demand
+Help me figure out a schedule for the gym and classes,planning,help me figure out a schedule for the gym and classes
+I'm nervous about my presentation tomorrow,motivation,i m nervous about my presentation tomorrow
+My code never works and I feel useless,motivation,my code never works and i feel useless
+Nudge me to practice piano after dinner,reminder,nudge me to practice piano after dinner
+How do I find the slope of a line,learning_help,how do i find the slope of a line
+Help me arrange my errands for the afternoon,planning,help me arrange my errands for the afternoon
+Ping me tonight about the flashcards,reminder,ping me tonight about the flashcards
+Remind me to text my study group tomorrow,reminder,remind me to text my study group tomorrow
+Plan the agenda for my study group meeting,planning,plan the agenda for my study group meeting
+Tell me something to keep me going,motivation,tell me something to keep me going
+How do neural networks learn,learning_help,how do neural networks learn
+Everyone else seems to understand this except me,motivation,everyone else seems to understand this except me
+I need some inspiration to keep working on my project,motivation,i need some inspiration to keep working on my project
+How do I plan a semester with six classes,planning,how do i plan a semester with six classes
+What is the difference between == and is in Python,learning_help,what is the difference between and is in python
+Help me understand Newton's second law,learning_help,help me understand newton s second law
+How should I organize my notes for the semester,planning,how should i organize my notes for the semester
+How does a hash table store data,learning_help,how does a hash table store data
+I keep making mistakes and it's frustrating,motivation,i keep making mistakes and it s frustrating
+Remind me about the career fair on Wednesday,reminder,remind me about the career fair on wednesday
+What is the meaning of the word ubiquitous,learning_help,what is the meaning of the word ubiquitous
+Remind me to take out the trash tonight,reminder,remind me to take out the trash tonight
+What does big O notation mean,learning_help,what does big o notation mean
+Create a plan to clean up my coding projects folder,planning,create a plan to clean up my coding projects folder
+Explain what an API is like I'm five,learning_help,explain what an api is like i m five
+Tell me to take a break in 30 minutes,reminder,tell me to take a break in 30 minutes
+It's hard to stay positive after so many rejections,motivation,it s hard to stay positive after so many rejections
+Organize my upcoming deadlines into a calendar,planning,organize my upcoming deadlines into a calendar
+Remind me to fill out the course evaluation,reminder,remind me to fill out the course evaluation
+Remind me why I started learning to code,motivation,remind me why i started learning to code
+Remind me to cancel the free trial before it renews,reminder,remind me to cancel the free trial before it renews
+I want to plan my summer internship applications,planning,i want to plan my summer internship applications
+Help me organize tomorrow,planning,help me organize tomorrow
+What order should I do my homework in tonight,planning,what order should i do my homework in tonight
+Set a reminder to return the borrowed charger,reminder,set a reminder to return the borrowed charger
+What is a stack versus a queue,learning_help,what is a stack versus a queue
+I need motivation to wake up early and study,motivation,i need motivation to wake up early and study
+Make a note to remind me about my mom's birthday,reminder,make a note to remind me about my mom s birthday
+Set up a revision calendar before the exam,planning,set up a revision calendar before the exam
+Why should I keep going when nothing works,motivation,why should i keep going when nothing works
+Remind me tomorrow morning to print my essay,reminder,remind me tomorrow morning to print my essay
+I need a push to start writing my essay,motivation,i need a push to start writing my essay
+Can you jog my memory about the project meeting later,reminder,can you jog my memory about the project meeting later
+I don't understand the difference between mitosis and meiosis,learning_help,i don t understand the difference between mitosis and meiosis
+What's a pointer in C,learning_help,what s a pointer in c
+I need some encouragement to keep studying,motivation,i need some encouragement to keep studying
+Can you remind me to submit the lab report by Friday,reminder,can you remind me to submit the lab report by friday
+How do I read a confusion matrix,learning_help,how do i read a confusion matrix
+Sort these tasks into today and tomorrow,planning,sort these tasks into today and tomorrow
+Alert me when it's time to leave for class,reminder,alert me when it s time to leave for class
+Give me a little motivation to finish the semester strong,motivation,give me a little motivation to finish the semester strong
+Make a timetable that covers all four subjects,planning,make a timetable that covers all four subjects
+I'm confused about how inheritance works in Java,learning_help,i m confused about how inheritance works in java
+Explain the difference between TCP and UDP,learning_help,explain the difference between tcp and udp
+What is a prime number,learning_help,what is a prime number
+Ping me at 6 to start my homework,reminder,ping me at 6 to start my homework
+Remind me before 9 to join the online lecture,reminder,remind me before 9 to join the online lecture
+What is the difference between RAM and storage,learning_help,what is the difference between ram and storage
+Say something to keep me from giving up,motivation,say something to keep me from giving up
+Draft a timeline for our group project,planning,draft a timeline for our group project
+Make sure to remind me to read my emails,reminder,make sure to remind me to read my emails
+Can you help me understand photosynthesis,learning_help,can you help me understand photosynthesis
+How do I calculate the area of a circle,learning_help,how do i calculate the area of a circle
+Remind me to bring my calculator to the exam,reminder,remind me to bring my calculator to the exam
+Give me an inspiring quote about perseverance,motivation,give me an inspiring quote about perseverance
+Give me a heads up before the registration deadline,reminder,give me a heads up before the registration deadline
+Describe how the heart pumps blood,learning_help,describe how the heart pumps blood
+Help me find the energy to finish today,motivation,help me find the energy to finish today
+Remind me in ten minutes to get back to work,reminder,remind me in ten minutes to get back to work
+Why is the sky blue,learning_help,why is the sky blue
+Help me understand what a variable is,learning_help,help me understand what a variable is
+Help me prioritize between the club meeting and homework,planning,help me prioritize between the club meeting and homework
+Help me rearrange my schedule after missing a day,planning,help me rearrange my schedule after missing a day
+Set a reminder for the group meeting at 3pm,reminder,set a reminder for the group meeting at 3pm
+Help me allocate time for each chapter,planning,help me allocate time for each chapter
+I want a reminder to submit my timesheet,reminder,i want a reminder to submit my timesheet
+Can you help me make a study timetable,planning,can you help me make a study timetable
+Explain binary search in simple words,learning_help,explain binary search in simple words
+Build me a daily routine that includes exercise,planning,build me a daily routine that includes exercise
+Teach me how to solve quadratic equations,learning_help,teach me how to solve quadratic equations
+I feel stuck and unmotivated,motivation,i feel stuck and unmotivated
+Create an hour-by-hour plan for my exam day,planning,create an hour by hour plan for my exam day
+Remind me to download the lecture slides,reminder,remind me to download the lecture slides
+I feel like a failure today,motivation,i feel like a failure today
+Lift my spirits before the big test,motivation,lift my spirits before the big test
+"I have too much to do this week, help me organize it",planning,i have too much to do this week help me organize it
+I need a strategy for spreading out my reading assignments,planning,i need a strategy for spreading out my reading assignments
+Make a checklist for moving into my dorm,planning,make a checklist for moving into my dorm
+I've been studying for hours and feel drained,motivation,i ve been studying for hours and feel drained
+Help me split this big assignment into daily goals,planning,help me split this big assignment into daily goals
+Plan how I can catch up on missed lectures,planning,plan how i can catch up on missed lectures
+Help me organize the order of topics to review,planning,help me organize the order of topics to review
+Give me a pep talk before my exam,motivation,give me a pep talk before my exam
+Set an alarm to remind me to stretch,reminder,set an alarm to remind me to stretch
+How does encryption keep data safe,learning_help,how does encryption keep data safe
+Make a schedule for my Saturday,planning,make a schedule for my saturday
+Make a weekly meal and study plan,planning,make a weekly meal and study plan
+Encourage me to go to the gym after class,motivation,encourage me to go to the gym after class
+I don't feel like doing anything today,motivation,i don t feel like doing anything today
+Remind me to drink water every hour,reminder,remind me to drink water every hour
+I feel like giving up on learning to code,motivation,i feel like giving up on learning to code
+I've been procrastinating all day and feel bad,motivation,i ve been procrastinating all day and feel bad
+Tell me later to call the bank,reminder,tell me later to call the bank
+Build a study plan for the AWS certification,planning,build a study plan for the aws certification
+I'm stuck on understanding linked lists,learning_help,i m stuck on understanding linked lists
+I feel behind compared to my classmates,motivation,i feel behind compared to my classmates
+Can you motivate me to start my homework,motivation,can you motivate me to start my homework
+Show me how to convert Celsius to Fahrenheit,learning_help,show me how to convert celsius to fahrenheit
+I'm so tired of studying and want to quit,motivation,i m so tired of studying and want to quit
+How does merge sort work,learning_help,how does merge sort work
+Help me remember to take my vitamins,reminder,help me remember to take my vitamins
+How do vaccines train the immune system,learning_help,how do vaccines train the immune system
+Please remember to tell me to water the plants,reminder,please remember to tell me to water the plants
+"I keep forgetting to back up my code, so remind me",reminder,i keep forgetting to back up my code so remind me
+Remind me next week to book a haircut,reminder,remind me next week to book a haircut
+Tell me I can do this,motivation,tell me i can do this
+Organize my weekend so I can study and rest,planning,organize my weekend so i can study and rest
+Could you remind me to reply to my lab partner's message,reminder,could you remind me to reply to my lab partner s message
+I don't think I'm smart enough for this class,motivation,i don t think i m smart enough for this class
+Help me plan the next two weeks of coding practice,planning,help me plan the next two weeks of coding practice
+What does the HTTP status code 404 mean,learning_help,what does the http status code 404 mean
+Why does my for loop run one extra time,learning_help,why does my for loop run one extra time
+Help me stay positive about learning Java,motivation,help me stay positive about learning java
+Reminder to email the TA about my grade,reminder,reminder to email the ta about my grade
+Help me outline the steps for my science fair project,planning,help me outline the steps for my science fair project
+I'm doubting whether I chose the right major,motivation,i m doubting whether i chose the right major
+Say something encouraging please,motivation,say something encouraging please
+What does it mean when code is asynchronous,learning_help,what does it mean when code is asynchronous
+I don't get how derivatives work,learning_help,i don t get how derivatives work
+Remind me to review chapter five before the quiz,reminder,remind me to review chapter five before the quiz
+Help me organize my study schedule,planning,help me organize my study schedule
+Help me break this project into smaller steps,planning,help me break this project into smaller steps
+Remind me to study Java tonight,reminder,remind me to study java tonight
+Remember that my calculus quiz is on Monday,reminder,remember that my calculus quiz is on monday
+Remind me to review my notes,reminder,remind me to review my notes
+Plan my evening so I finish everything by 10,planning,plan my evening so i finish everything by 10
+Help me set goals for this semester,planning,help me set goals for this semester
+Organize my to-do list by priority,planning,organize my to do list by priority
+Help me plan a realistic workload for this week,planning,help me plan a realistic workload for this week
+Help me organize my project tasks on a board,planning,help me organize my project tasks on a board
+I got rejected from the internship and feel down,motivation,i got rejected from the internship and feel down
+Remind me to log my study hours each evening,reminder,remind me to log my study hours each evening
+What is TF-IDF,learning_help,what is tf idf
+Lay out a weekly plan for learning Python,planning,lay out a weekly plan for learning python
+Give me a reason to get out of bed and study,motivation,give me a reason to get out of bed and study
+Can you clarify what a function parameter is,learning_help,can you clarify what a function parameter is
+Create a morning routine for school days,planning,create a morning routine for school days
+Convince me to keep studying for one more hour,motivation,convince me to keep studying for one more hour
+I need encouragement to finish this assignment,motivation,i need encouragement to finish this assignment
+Remind me about the library book due date,reminder,remind me about the library book due date
+I'm burned out and can't focus anymore,motivation,i m burned out and can t focus anymore
+Explain how a Python loop works,learning_help,explain how a python loop works

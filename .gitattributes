@@ -1,0 +1,4 @@
+# Keep CSV files byte-for-byte so data/splits/split_info.json's SHA-256
+# fingerprint of data/intents.csv still matches after checkout.
+*.csv -text
+*.joblib binary

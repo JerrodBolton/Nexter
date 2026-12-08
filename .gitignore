@@ -1,0 +1,8 @@
+# Virtual environment and Python caches
+.venv/
+__pycache__/
+*.pyc
+
+# User corrections can contain private messages; review them before
+# adding any to data/intents.csv.
+data/feedback/
